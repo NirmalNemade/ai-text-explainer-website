@@ -1,0 +1,193 @@
+.install-page {
+    min-height: 100vh;
+}
+
+.install-guide {
+    padding: 8rem 0 4rem;
+}
+
+.guide-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.guide-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.guide-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+}
+
+.install-steps {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.install-step {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    transition: all 0.3s ease;
+}
+
+.install-step:hover {
+    border-color: rgba(102, 126, 234, 0.5);
+    transform: translateX(10px);
+}
+
+.step-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.step-badge {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-gradient);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.step-heading {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.step-content {
+    margin-left: 66px;
+}
+
+.step-content p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.step-content ol {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.step-content li {
+    margin-bottom: 0.75rem;
+}
+
+.step-content code {
+    background: var(--dark-surface);
+    border: 1px solid var(--dark-border);
+    border-radius: 0.25rem;
+    padding: 0.2rem 0.4rem;
+    font-family: 'Courier New', monospace;
+    color: #667eea;
+    font-size: 0.9em;
+}
+
+.step-content a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.step-content a:hover {
+    text-decoration: underline;
+}
+
+.info-box {
+    background: rgba(102, 126, 234, 0.1);
+    border: 1px solid rgba(102, 126, 234, 0.3);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.info-box-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 0.5rem;
+}
+
+.info-box-content {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.warning-box {
+    background: rgba(245, 87, 108, 0.1);
+    border: 1px solid rgba(245, 87, 108, 0.3);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.warning-box-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    color: #f5576c;
+    margin-bottom: 0.5rem;
+}
+
+.troubleshooting {
+    background: var(--dark-surface);
+    padding: 3rem 0;
+}
+
+.troubleshooting-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.trouble-item {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+}
+
+.trouble-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #f5576c;
+    margin-bottom: 0.75rem;
+}
+
+.trouble-solution {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .step-content {
+        margin-left: 0;
+    }
+
+    .step-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .install-step:hover {
+        transform: none;
+    }
+}
